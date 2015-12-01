@@ -19,7 +19,7 @@ Usage:
 ```
 [[!GAxUserQRcode]]
 
-<img src="[[+qrCode]]" height="200" width="200" />
+[[+qrCode:notempty=`<img src="[[+qrCode]]" height="200" width="200" />`]]
 ```
 Properties:
 * userID: default to current user.

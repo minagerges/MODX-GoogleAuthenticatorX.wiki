@@ -26,7 +26,7 @@ Usage:
 [[!GAxUserQRcode]]
 ```
 ```
-[[+qrCode:notempty=`<img src="[[+gax.qrCode]]" height="200" width="200" />`]]
+[[+gax.qrCode:notempty=`<img src="[[+gax.qrCode]]" height="200" width="200" />`]]
 [[+gax.secret]]
 [[+gax.uri]]
 ```

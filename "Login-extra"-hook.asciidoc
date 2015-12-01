@@ -13,14 +13,18 @@ Add to your "loginTpl", just below password part
 </label>
 ```
 
+
+
 **2. GAxUserQRcode:** is a snippet to retrieve user qrCode
 
 Usage:
 ```
 [[!GAxUserQRcode]]
-
+```
+```
 [[+qrCode:notempty=`<img src="[[+qrCode]]" height="200" width="200" />`]]
 ```
 Properties:
+
 * userID: default to current user.
 * toPlaceholder: default "qrCode"

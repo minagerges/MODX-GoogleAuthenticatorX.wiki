@@ -8,9 +8,9 @@ Usage:
 ```
 Add to your "loginTpl", just below password part
 ```
-<label class="loginUsernameLabel">[[%gax.authkey? &namespace=`GoogleAuthenticatorX`]]`
-     `<input class="loginUsername" type="text" name="token" />`
-</label>`
+<label class="loginUsernameLabel">[[%gax.authkey? &namespace=`GoogleAuthenticatorX`]]
+     <input class="loginUsername" type="text" name="token" />
+</label>
 ```
 
 **2. GAxUserQRcode:** is a snippet to retrieve user qrCode

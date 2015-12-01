@@ -17,6 +17,10 @@ Add to your "loginTpl", just below password part
 
 **2. GAxUserQRcode:** is a snippet to retrieve user qrCode
 
+Shall be used within an email or a temporary page, never let users have access to the QR-code or secret all the time, otherwise anyone hijacks to the account can get the token value as well. Best to be included in the initial registration email confirmation.
+
+NB. Calling this snippet shall create user's secret token if not present
+
 Usage:
 ```
 [[!GAxUserQRcode]]
@@ -28,3 +32,12 @@ Properties:
 
 * userID: default to current user.
 * toPlaceholder: default "qrCode"
+
+.Additional information
+____
+
+End user instructions can be displayed/emailed to users via below lexicon call
+```
+[[%gax.notifyemail_body? &namespace=`GoogleAuthenticatorX` &topic=`emailtpl` &username=`[[+username]]`]]
+```
+____

@@ -26,13 +26,15 @@ Usage:
 [[!GAxUserQRcode]]
 ```
 ```
-[[+qrCode:notempty=`<img src="[[+qrCode]]" height="200" width="200" />`]]
+[[+qrCode:notempty=`<img src="[[+gax.qrCode]]" height="200" width="200" />`]]
+[[+gax.secret]]
+[[+gax.uri]]
 ```
 Properties:
 
 * userID: default to current user.
 * size: qrcode size, default "200"
-* toPlaceholder: default "qrCode"
+* toPlaceholder: default "gax"
 
 .Additional information
 ____

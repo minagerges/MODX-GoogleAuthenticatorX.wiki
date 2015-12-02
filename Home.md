@@ -20,6 +20,14 @@
 
 To disable Google Authenticator functionality for a specific user, do so from "GoogleAuthenticatorX" tab in users tab.
 
+Similarly for user-Groups by creating setting "gax_disabled" with value 1 "YES as below:
+
+* Key: gax_disabled
+* Name: setting_gax_disabled
+* Field Type: YES/NO
+* Namespace: GoogleAuthenticatorX
+* Area Lexicon Entry: Default 
+
 ### System Settings:
 **Allow Courtesy login**
 Enables users to have 1 time successful log-in to be provided with their QR-code. _(NB. Users are will not be able to perform any actions in the manager)_
@@ -29,6 +37,9 @@ Returns MODX manager login back to the status before GoogleAuthenticatorX
 
 **Show secret in users profile**
 Enables users to see their QR-code in their manager profile.
+
+**QR-code issuer value**
+Set the QR-code issuer value, default to site_name.
 
 ## IMPORTANT NOTE:
 If you run to any issues and can not log-in to MODX manager, modify "System Settings" table in MODX database, set **gax_disabled** value to 1

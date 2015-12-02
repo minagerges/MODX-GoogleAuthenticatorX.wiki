@@ -15,7 +15,7 @@ Add to your "loginTpl", just below password part
 
 
 
-**2. GAxUserQRcode:** is a snippet to retrieve user qrCode
+**2. GAxUserQRcode:** is a snippet to retrieve user qrCode & 2FA secret
 
 Shall be used within an email or a temporary page, never let users have access to the QR-code or secret all the time, otherwise anyone hijacks to the account can get the token value as well. Best to be included in the initial registration email confirmation.
 
@@ -39,8 +39,10 @@ Properties:
 .Additional information
 ____
 
-End user instructions can be displayed/emailed to users via below lexicon call
+End user general instructions can be displayed/emailed to users via below lexicon call
 ```
-[[%gax.notifyemail_body? &namespace=`GoogleAuthenticatorX` &topic=`emailtpl` &username=`[[+username]]`]]
+[[%gax.notifyemail_body? &namespace=`GoogleAuthenticatorX` &topic=`emailtpl` &username=`[[!+modx.user.username]]`]]
 ```
+
+Remember again that qrCode should only be supplied to end users only once.
 ____

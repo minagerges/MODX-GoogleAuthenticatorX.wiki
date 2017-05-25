@@ -42,4 +42,8 @@ Enables users to see their QR-code in their manager profile.
 Set the QR-code issuer value, default to site_name.
 
 ## IMPORTANT NOTE:
-If you run to any issues and can not log-in to MODX manager, modify "System Settings" table in MODX database, set **gax_disabled** value to 1
+If you run to any issues and can not login to MODX manager, modify "System Settings" table in MODX database, set **gax_disabled** value to **1**, then delete cache file "_core/cache/system_settings/config.cache.php_"
+
+**OR**
+
+Edit "_core/cache/system_settings/config.cache.php_", search for "**gax_disabled**" and change its value to **1**

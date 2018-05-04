@@ -29,24 +29,22 @@ Similarly for user-Groups by creating setting "**gax_disabled**" with value **1*
 * **Area Lexicon Entry:** Default 
 
 ### System Settings:
-**Allow Courtesy login: **
+**Allow Courtesy login:**
 Enables users to have 1 time successful log-in to be provided with their QR-code. _(NB. Users are will not be able to perform any actions in the manager)_
 
-**Disable 2-factor authentication: **
+**Disable 2-factor authentication:**
 Returns MODX manager login back to the status before GoogleAuthenticatorX
 
-**Show secret in users profile: **
+**Show secret in users profile:**
 Enables users to see their QR-code in their manager profile.
 
-**QR-code issuer value**
+**QR-code issuer value:**
 Set the QR-code issuer value, default to site_name.
+
+**Encryption Key:**
+The encryption key used for 2FA secret encryption. Must match cipher method (AES-256-CBC) requirements, currently 64 characters hex value.  _subject to change in future updates_
 
 ## IMPORTANT NOTES:
 * If you run to any issues and can not login to MODX manager, apply one of below solutions:
     * **_[Option 1]_**: Modify "System Settings" table in MODX database, set **gax_disabled** value to **1**, then delete cache file "_core/cache/system_settings/config.cache.php_".
     * **_[Option 2]_**: Edit "_core/cache/system_settings/config.cache.php_", search for "**gax_disabled**" and change its value to **1**
-
-* After updating ModX, login fails with _"Invalid authentication key"_ error:
-    * This issue is caused by Modx update generating new identifier which is
-used for encryption. That causes GAx to fail decrypting stored secret, thus a new secret is generated.
-         * To resolve that issue, apply one of the solutions above, then update your stored token on mobile device via the new Qr-code.
